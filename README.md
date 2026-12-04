@@ -1,5 +1,11 @@
 # Tiny checkers engine
 
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Giao888/makefun-tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Giao888/makefun-tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
+Entered in the make.fun bounty: https://make.fun/bounty/tiny-checkers-01-run-20261201
+
 A 4 KB checkers engine for make.fun tiny-checkers-01-run-20261201.
 
 `main.py` is a bitboard alpha-beta engine (iterative deepening to a fixed
